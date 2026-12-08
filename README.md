@@ -154,6 +154,10 @@ Tell your AI assistant:
 
 > Does the home screen match my Figma design?
 
+## Author
+
+Built by [Alejandro Sanabria](https://alejandrosanabria.com/) ([@alesanabriav](https://x.com/alesanabriav)).
+
 ## License
 
 [MIT](LICENSE)
